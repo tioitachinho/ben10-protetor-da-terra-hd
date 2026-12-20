@@ -1,6 +1,6 @@
 # Ben 10: Protetor da Terra para PC — Pacote HD
 
-Pacote opcional para o port [Ben 10: Protetor da Terra para PC](https://github.com/tioitachinho/ben10-protetor-da-terra): texturas e vídeos ampliados em 4x e o ícone com o logo. O download fica na página de Releases (`ben10-pacote-hd.zip`). O próprio jogo baixa e instala o pacote pela aba **Pacote HD**.
+Pacote opcional para o port [Ben 10: Protetor da Terra para PC](https://github.com/tioitachinho/ben10-protetor-da-terra): texturas e vídeos ampliados em 4x e o ícone com o logo. O download fica na página de Releases (`ben10-pacote-hd.zip`). O próprio jogo baixa e instala o pacote pelo botão **Pacotes** da tela inicial (na versão 0.1.0, aba **Pacote HD**).
 
 Para instalar à mão, extraia o zip na pasta do jogo, ao lado do `Ben10.exe`.
 
